@@ -8,9 +8,6 @@ A end-to-end **modern data warehouse** built on **MySQL 8.0**, following the
 CRM and ERP data from CSV files, cleanses and standardizes it, and models it
 into a star schema that is ready for analytics and reporting.
 
-> This is a MySQL implementation. The original reference design targets SQL
-> Server; every component here has been re-engineered for MySQL 8.0 (stored
-> procedures, `LOAD DATA`, window functions, strict-mode date handling, views).
 
 ---
 
